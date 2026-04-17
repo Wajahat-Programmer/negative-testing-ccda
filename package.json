@@ -1,0 +1,16 @@
+{
+  "name": "negative-testing-ccda-validator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pure Node.js validator for CCDA negative-testing documents.",
+  "type": "commonjs",
+  "scripts": {
+    "validate": "node src/cli.js validate:batch --dir .",
+    "validate:file": "node src/cli.js validate:file",
+    "validate:batch": "node src/cli.js validate:batch"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "^0.8.11",
+    "xpath": "^0.0.34"
+  }
+}
